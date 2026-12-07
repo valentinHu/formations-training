@@ -1,0 +1,28 @@
+:host {
+  display: block;
+}
+
+.navbar{
+  display: flex;
+  align-content: center;
+  gap: 1.5rem;
+  padding: 1rem 2rem;
+  background: #1e293b;
+  color: white;
+}
+
+.logo{
+  font-weight: bold;
+  margin-right: auto;
+}
+
+.navbar a{
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+
