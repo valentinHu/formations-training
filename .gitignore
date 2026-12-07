@@ -1,0 +1,8 @@
+# Configuration des IDE (propre à chaque développeur)
+.idea/
+.vscode/
+*.iml
+
+# Fichiers système
+.DS_Store
+Thumbs.db
