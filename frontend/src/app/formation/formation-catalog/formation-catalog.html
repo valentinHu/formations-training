@@ -1,0 +1,19 @@
+<h2>Catalogue des formations</h2>
+
+<div class="grid">
+  @for (formation of formations; track formation.id) {
+    <article class="card">
+      <h3>{{ formation.title }}</h3>
+      <p>📍 {{ formation.location }}</p>
+      <p>📅 {{ formation.date | date: 'dd/MM/yyyy' }}</p>
+
+      <ul class="tags">
+        @for (tag of formation.tags; track tag) {
+          <li>{{ tag }}</li>
+        }
+      </ul>
+    </article>
+  } @empty {
+    <p>Aucune formation disponible pour le moment.</p>
+  }
+</div>

@@ -1,6 +1,6 @@
-import { Formation}  from './formation.model';
+import { Formation } from './formation.model';
 
-export const FORMATION_MOCK: Formation[] = [
+export const FORMATIONS_MOCK: Formation[] = [
   {
     id: '1',
     title: 'Angular pour débutants',
